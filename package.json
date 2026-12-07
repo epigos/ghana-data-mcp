@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.30.0",
-    "agents": "^0.24.0",
+    "agents": "^0.34.1",
     "linkedom": "^0.18.13",
     "zod": "^4.6.5"
   },
